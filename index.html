@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!--linkingfont owsome for icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!--linking for the swiper-->
+    <link rel="stylesheet"  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar section-content">
+            <!-- Logo container -->
+            <div class="logo-container">
+                <img src="images/logo.png" alt="Logo" class="logo">
+            </div>
+            <ul class="nav-menu">
+                <button id="menu-close-button" class="fas fa-times"></button>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#project" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <button id="menu-open-button" class="fas fa-bars"></button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+
+            <div class="hero-content glass" data-animate>
+                <h1>Hi, I'm <span class="highlight">Savyata Adhikari</span></h1>
+                <p class="hero-desc typing-desc">I build projects in Web Dev, AI,& Networking. </p>
+
+                <div class="social-link-class">
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <div class="buttons">
+                    <a href="#contact" class="button contact">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="hero-image"> 
+            <img src="images/hero.png" class="hero-image">
+            </div>
+
+        </section>
+
+
+        
+                
+
+
+
+
+
+        <!-- About Us Section -->
+        <section class="about-section" id="about">
+            <div class="section-content">
+                <div class="about-wrapper-image">
+                    <img src="images\mypic.jpeg" alt="About" class="about-image">
+                </div>
+                <div class="about-details">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="text">Welcome to my Portfolio website,I <b>Savyata Adhikari</b>,am a third-year Computer Engineering student at Khwopa College of Engineering (KHCE). I have a strong interest in web and software development, with hands-on experience in HTML, CSS, JavaScript, React, Node.js, Express, C++, and basic Java, along with foundational knowledge of IoT. I enjoy building practical projects and continuously improving my technical skills</p>
+        
+                    <div class="social-link-class">
+                        <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+       
+        <!-- Skills section -->
+        <section class="skills-section" id="skills">
+            <h2 class="section-title">Skills</h2>
+            <div class="section-content">
+                <div class="slider-container swiper">
+                    <div class="slider-wrapper">
+                        <ul class="testimonials-list swiper-wrapper">
+        
+                            <!-- Skill 1: web1 -->
+                            <li class="skill swiper-slide">
+                                <div class="user-image-wrapper">
+                                    <img src="images/html.png" class="skill-img">
+                                    
+                                </div>
+                                <h3 class="name">HTML / CSS / JavaScript</h3>
+                                <i class="feedback">"Hands-on experience in developing responsive websites and interactive web projects using modern front-end practices."</i>
+                            </li>
+
+                            <!-- Skill 2: web2 -->
+                            <li class="skill swiper-slide">
+                                <div class="user-image-wrapper">
+                                    <img src="images/react.png" class="skill-img">
+                                    
+                                </div>
+                                <h3 class="name">React</h3>
+                                <i class="feedback">"Gained practical experience in React by developing several web applications, implementing component reusability, hooks, and efficient UI rendering."</i>
+                            </li>
+
+                            <!-- Skill 3: web3 -->
+                            <li class="skill swiper-slide">
+                                <div class="user-image-wrapper">
+                                    <img src="images/node.png" class="skill-img">
+                                    
+                                </div>
+                                <h3 class="name">Node.js Express</h3>
+                                <i class="feedback">"Learned and applied Node.js and Express to build real-world backend projects, focusing on API development, routing, middleware, and frontend-backend integration"</i>
+                            </li>
+
+                            <!-- Skill 4: Database -->
+                            <li class="skill swiper-slide">
+                                <div class="user-image-wrapper">
+                                    <img src="images/oracle.png" class="skill-img">
+                                    
+                                </div>
+                                <h3 class="name">SQL Oracle</h3>
+                                <i class="feedback">"The handcrafted windows from Bhaktapur are stunning! The quality and attention to detail are unmatched. Highly recommend!"</i>
+                            </li>
+
+
+                            <!-- Skill 5: language -->
+                            <li class="skill swiper-slide">
+                                <div class="user-image-wrapper">
+                                    <img src="images/cpp.png" class="skill-img">
+                                    
+                                </div>
+                                <h3 class="name">C++ Java</h3>
+                                <i class="feedback">" Demonstrated strong programming skills in C++ with hands-on practice in algorithms and problem-solving; foundational understanding of Java programming concepts."</i>
+                            </li>
+
+                            <!-- Skill 6: IOT -->
+                            <li class="skill swiper-slide">
+                                <div class="user-image-wrapper">
+                                    <img src="images/iot.png" class="skill-img">
+                                    
+                                </div>
+                                <h3 class="name">Iot</h3>
+                                <i class="feedback">"Working knowledge of IoT concepts with hands-on project experience using sensors and microcontrollers"</i>
+                            </li>
+
+        
+        
+                        </ul>
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        
+
+        <!-- Menu section -->
+        <section class="project-section" id="project"> 
+            <div class="section-content"> 
+                <h2 class="section-title">MY PROJECTS</h2>
+                <ul class="menu-list"> 
+                    <li class="menu-item">
+                        <img src="images\botai.avif" class="project-img">
+                        <h3>AI Chatbot</h3>
+                        <p>NLP based chatbot using Python.</p>
+                    </li>
+                    
+                    <li class="menu-item">
+                        <img src="images\ioypro.jpg" class="project-img">
+                        <h3>IoT Automation</h3>
+                        <p>Small bot projects with ardinos.</p>
+                    </li>
+
+                    <li class="menu-item">
+                        <img src="images\eccomerce.jpg" class="project-img">
+                        <h3>E-Commerce Website</h3>
+                        <p>React + Express full stack system.</p>
+                    </li>
+
+                    
+                    <li class="menu-item">
+                        <img src="images\machine.jpg" class="project-img">
+                        <h3>Market prediction</h3>
+                        <p>Predicts if the company stock goes bull or bear in <i class="fa fa-youtube-square" aria-hidden="true"></i>.</p>
+                    </li>
+                    
+                </ul> 
+            </div> 
+        </section>
+
+
+      
+
+        <!-- Contact section --> 
+        <section class="contact-section" id="contact"> 
+        <h2 class="section-title">Contact Me</h2> 
+        <div class="section-content"> 
+        <ul class="contact-info-list"> 
+        <li class="contact-info"> 
+        <i class="fa-solid fa-location-crosshairs"></i> 
+        <p>Sallaghari,Bhaktapur</p> 
+        </li>
+        <li class="contact-info"> 
+            <i class="fa-regular fa-envelope"></i> 
+            <p>savyataadhikari2020@gmail.com</p> 
+            </li> 
+            <li class="contact-info"> 
+            <i class="fa-solid fa-phone"></i> 
+            <p>XXX-XXXXX</p> 
+            </li> 
+         
+            <li class="contact-info"> 
+            <i class="fa-solid fa-globe"></i> 
+            <p>www.savyataadhikari.com</p> 
+            </li> 
+            </ul> 
+            <form action="#" class="contact-form">
+                <input type="text" placeholder="Your name" class="form-input" required>
+            
+                <input type="email" placeholder="Your email" class="form-input" required>
+            
+                <textarea placeholder="Your message" class="form-input" required></textarea>
+            
+                <button type="submit" class="submit-button">Submit</button>
+            </form>
+        </div>
+        </section>     
+    </main>
+    <!-- Footer section --> 
+    <footer class="footer-section"> 
+        <div class="section-content"> 
+            <p class="copyright-text">@ 2025 SAVYATA ADHIKARI</p> 
+            <div class="social-link-list"> 
+                <a href="#" class="social-link"><i class="fa-brands fa-github"></i></a> 
+                <a href="#" class="social-link"><i class="fa-brands 
+                fa-instagram"></i></a> 
+                <a href="#" class="social-link"><i class="fa-brands 
+                fa-linkedin"></i></a> 
+            </div> 
+            <p class="policy-text"> 
+                <a href="#" class="policy-link">Privacy policy</a> 
+            </p> 
+        </div> 
+    </footer>
+
+    <!-- linking swiper script  -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
